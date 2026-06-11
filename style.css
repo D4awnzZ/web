@@ -1,0 +1,93 @@
+#page-wrapper{
+    background-color: white;
+    max-width: 45.0rem;
+    margin: 1.0rem auto;
+    padding: 2.5rem;
+
+    border: 0.6rem solid orange;
+
+    outline: 0.5rem double orange;
+
+    outline-offset: 0.5rem;
+
+    box-shadow: 
+    0 0 0 1rem blue;
+
+    background-image: url('cs2-home-bg-centered.webp');
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: white;  
+    background-attachment: fixed;
+}
+
+
+h1, h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: orange;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-top: 2.0rem;
+    margin-bottom: 1.0rem;
+}
+
+#intro {
+    font-family: 'Orbitron', sans-serif;
+    color: orange;
+    font-size: 1.1rem;
+    line-height: 1rem;
+}
+
+#intro:hover{
+    color:white
+}
+
+table {
+    color: orange;
+    border: 0.1rem solid;
+    border-spacing: 0.2rem;
+    margin: 1.0rem 0;
+
+}
+table:hover{
+    color: white;
+}
+
+table caption span {
+    color: dodgerblue;
+    display: block;
+    text-align: center;
+    margin-bottom: 0.1rem;
+}
+
+th, td {
+    border: 0.1rem solid dodgerblue;
+    text-align: left; 
+    font-size: 1.0rem;
+}
+
+hr{
+    color: white;
+}
+
+a {
+    color: blue;
+}
+
+.CS{
+    width: 5rem;
+    height: auto;
+}
+
+footer{
+    color: blue;
+}
